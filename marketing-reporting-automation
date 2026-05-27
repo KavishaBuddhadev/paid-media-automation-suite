@@ -1,0 +1,116 @@
+## Problem Statement
+
+Manual pacing checks and recurring campaign reports were time-consuming, repetitive, and difficult to scale across multiple ad accounts. 
+This project was created to reduce operational effort and improve consistency through automation.
+
+## Workflow Summary
+
+1. Pull campaign data through API integration
+2. Standardize fields required for reporting
+3. Compare spend against planned budget pacing
+4. Generate output files for recurring monitoring
+5. Schedule the workflow for regular execution
+
+##Challenges Solved
+
+- handling multiple ad accounts in a single workflow
+- supporting both campaign-budget and ad set-budget structures
+- reducing dependency on manual exports
+- improving consistency in recurring reporting outputs
+
+# Paid Media Automation Suite
+
+This repository showcases automation workflows built for paid media reporting and campaign monitoring using API-based data extraction, automated transformations, and scheduled reporting logic.
+
+The project focuses on reducing manual effort in recurring campaign operations by automating two core workflows:
+
+- Automated pacing tracker
+- Automated weekly performance reporting
+
+---
+
+## Project Overview
+
+In performance marketing operations, recurring tasks such as pacing checks and weekly reporting often require manual downloads, repetitive formatting, and cross-checking against planning sheets. This project was built to streamline those workflows through automation.
+
+The automation framework is designed to:
+
+- fetch campaign performance data programmatically
+- calculate pacing against planned budgets
+- handle campaign-level and ad set-level budget logic
+- generate recurring output files for reporting
+- support multi-account monitoring
+- reduce manual reporting effort and improve consistency
+
+---
+
+## Key Use Cases
+
+### 1) Automated Pacing Tracker
+This workflow monitors campaign spend pacing against planned budgets and helps identify under-delivery or over-delivery trends.
+
+**Core capabilities:**
+- pulls campaign performance data using API access
+- calculates actual spend vs expected spend
+- flags pacing status
+- supports multiple ad accounts
+- handles both campaign-level and ad set-level budgets
+- generates daily tracker outputs
+
+---
+
+### 2) Automated Weekly Report
+This workflow automates recurring campaign reporting by extracting performance metrics and structuring them into a reusable reporting format.
+
+**Core capabilities:**
+- pulls campaign metrics through API integration
+- organizes weekly performance into a reporting-friendly structure
+- supports repeatable refreshes
+- reduces manual download and formatting effort
+- enables faster stakeholder sharing
+
+---
+
+## Tools & Concepts Used
+
+- API-based data extraction
+- Python automation
+- Scheduled task execution
+- Excel/CSV output generation
+- Marketing performance reporting
+- Budget pacing logic
+- Multi-account workflow design
+
+---
+
+## Business Impact
+
+This project was built to solve high-frequency manual tasks in paid media operations.
+
+**Impact areas:**
+- reduced repetitive manual reporting work
+- improved reporting consistency
+- enabled faster pacing visibility
+- supported scalable monitoring across multiple accounts
+- created a reusable automation framework for campaign operations
+
+---
+
+## Repository Structure
+
+```text
+paid-media-automation-suite/
+│
+├── pacing-tracker/
+│ ├── sample_input/
+│ ├── sample_output/
+│ ├── pacing_tracker_script.py
+│ └── README.md
+│
+├── weekly-report-automation/
+│ ├── sample_input/
+│ ├── sample_output/
+│ ├── weekly_report_script.py
+│ └── README.md
+│
+└── main_README.md
